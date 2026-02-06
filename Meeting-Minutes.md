@@ -9,6 +9,7 @@
 - Reviewed Sprint 1 deliverables: tasks to do, tasks in progress, and tasks not started
 - Assigned work among team members
 - Set tentative plan for the next meeting
+
 ## Meeting 2
 ### Length of meeting
 - 30 minutes
@@ -23,3 +24,21 @@
 - Pankaj set up the GitHub repository
 - Updated Google Sheets with class information
 - Explained project setup and chosen technologies
+
+## Meeting 3
+### Length of meeting
+- 36 minutes
+### Attendance 
+- Jessie, Mo, Ope
+
+Start time - 5:00 pm Feb 6th
+
+- Suggested a set meeting time for continuous discussion and progress for the project
+- Discussed how to get started on the flow of the project
+- Discussed which features we should implement for Sprint 2
+(which are **User Authentication & Role Management** and **Course Creation & Management**)
+- Jessie agreed to draw out the ER diagram for our Database Schema
+- Started mapping out the entities in our database
+- Discussed the Testing Plan, Branching Strategy, and Coding Strategy
+
+End time - 5:36 pm Feb 6th
