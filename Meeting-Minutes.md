@@ -42,3 +42,18 @@ Start time - 5:00 pm Feb 6th
 - Discussed the Testing Plan, Branching Strategy, and Coding Strategy
 
 End time - 5:36 pm Feb 6th
+
+## Meeting 4
+### Length of Meeting
+- 30 minutes
+### Attendance
+- Jessie, Mo, Pankaj, Ope
+
+Start time - 6:00 pm Feb 11th
+
+-Talked about who will handle what features
+- Ope will start working Sign-in page
+- Mo will work on the registration page 
+- Jessie & Pankaj will be working on the backend/ DB side
+
+End Time - 6:30 pm Feb 11th
