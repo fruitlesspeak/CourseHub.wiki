@@ -51,7 +51,7 @@ End time - 5:36 pm Feb 6th
 
 Start time - 6:00 pm Feb 11th
 
--Talked about who will handle what features
+- Talked about who will handle what features
 - Ope will start working Sign-in page
 - Mo will work on the registration page 
 - Jessie & Pankaj will be working on the backend/ DB side
